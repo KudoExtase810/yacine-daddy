@@ -1,0 +1,270 @@
+{
+    "Metadata": {
+        "Root": {
+            "title": "SIMAF — Solutions de protection incendie en Algérie",
+            "titleTemplate": "%s | SIMAF",
+            "description": "SIMAF est le partenaire officiel exclusif de FirePro en Algérie. Solutions fiables de détection et d'extinction d'incendie pour l'industrie, les data centers, les hôpitaux et les infrastructures.",
+            "keywords": "protection incendie, extinction incendie, FirePro, aérosol, détection incendie, sécurité incendie, Algérie, SIMAF"
+        },
+        "Home": {
+            "title": "Solutions de protection incendie en Algérie",
+            "description": "Partenaire exclusif FirePro en Algérie. Nous concevons des systèmes fiables de détection et d'extinction pour l'industrie, les data centers, les hôpitaux et les infrastructures critiques."
+        },
+        "Products": {
+            "title": "Produits de protection incendie",
+            "description": "Découvrez notre gamme de générateurs d'aérosol FirePro, détecteurs de fumée et de chaleur, centrales de détection et extincteurs portatifs."
+        },
+        "Services": {
+            "title": "Nos solutions",
+            "description": "Services complets de protection incendie adaptés aux sites industriels, data centers, hôpitaux, hôtels, transports et infrastructures énergétiques."
+        },
+        "Portfolio": {
+            "title": "Portfolio",
+            "description": "Découvrez une sélection de projets de protection incendie réalisés par SIMAF en Algérie et au-delà."
+        },
+        "Blog": {
+            "title": "Blog",
+            "description": "Actualités, analyses et retours d'expérience de l'équipe SIMAF sur la sécurité incendie, les technologies d'extinction et les normes du secteur."
+        },
+        "Contact": {
+            "title": "Nous contacter",
+            "description": "Contactez SIMAF. Notre équipe vous répond sous 24 heures pour échanger sur votre projet de protection incendie."
+        }
+    },
+    "Navbar": {
+        "home": "Accueil",
+        "products": "Produits",
+        "services": "Solutions",
+        "portfolio": "Portfolio",
+        "blog": "Blog",
+        "contact": "Nous contacter",
+        "company": "SIMAF"
+    },
+    "Footer": {
+        "rights": "Tous droits réservés",
+        "socials": [
+            {
+                "label": "Facebook",
+                "url": "https://facebook.com",
+                "icon": "facebook"
+            },
+            {
+                "label": "Instagram",
+                "url": "https://instagram.com",
+                "icon": "instagram"
+            }
+        ]
+    },
+    "HomePage": {
+        "Hero": {
+            "cta": "Nous contacter",
+            "slides": [
+                {
+                    "title": "SIMAF — Partenaire officiel exclusif de FirePro en Algérie.",
+                    "image": "/heroimage1.png"
+                },
+                {
+                    "title": "Solutions De Lute Anti-incendie et Detection Incendie.",
+                    "image": "/heroimage2.png"
+                },
+                {
+                    "title": "Etude et Conception De Tout System De Protection Incendie.",
+                    "image": "/heroimage3.jpeg"
+                }
+            ]
+        },
+        "LogosWheel": {
+            "logos": [
+                { "alt": "Partenaire 1", "src": "/Cert/1.webp" },
+                { "alt": "Partenaire 2", "src": "/Cert/2.png" },
+                { "alt": "Partenaire 3", "src": "/Cert/3.png" },
+                { "alt": "Partenaire 4", "src": "/Cert/4.webp" },
+                { "alt": "Partenaire 5", "src": "/Cert/5.webp" },
+                { "alt": "Partenaire 6", "src": "/Cert/6.png" },
+                { "alt": "Partenaire 7", "src": "/Cert/7.webp" },
+                { "alt": "Partenaire 8", "src": "/Cert/8.webp" },
+                { "alt": "Partenaire 9", "src": "/Cert/9.webp" },
+                { "alt": "Partenaire 10", "src": "/Cert/10.webp" },
+                { "alt": "Partenaire 11", "src": "/Cert/11.png" }
+            ]
+        },
+        "Quote": {
+            "text": "Le meilleur pour éviter le pire.",
+            "author": "Ahmed Mahmoudi"
+        },
+        "Projects": {
+            "title": "Quelques-uns de nos projets",
+            "description": "Explorez certains des projets que nous avons réalisés au fil des ans.",
+            "viewAll": "Plus de projets",
+            "items": [
+                {
+                    "id": "1",
+                    "title": "Minister des Hydrocarbures et des Mines",
+                    "desc": "Extinction Automatique Aérosol Fire Pro",
+                    "image": "/Minister.svg"
+                },
+                {
+                    "id": "2",
+                    "title": "ELSEWEDY ELECTRIC ALGERIE",
+                    "desc": "Extinction Automatique Aérosol Fire Pro",
+                    "image": "/sweedy.jpg"
+                },
+                {
+                    "id": "3",
+                    "title": "LES SIEGES DE SONATRACH ",
+                    "desc": "Extinction Automatique Aérosol Fire Pro",
+                    "image": "/Sonatrach.png"
+                }
+            ]
+        },
+        "FeaturedServices": {
+            "title": "Nos Services",
+            "description": "Des solutions premium adaptées à vos besoins.",
+            "viewAll": "Découvrir nos solutions"
+        },
+        "Enroll": {
+            "title": "Prêt à travailler avec nous ?",
+            "description": "Contactez notre équipe — nous vous répondons sous 24 heures.",
+            "btn": "Nous contacter",
+            "photos": [
+                { "alt": "Photo 1", "src": "/FIREPRO.jpg" },
+                { "alt": "Photo 2", "src": "/Perso.png" },
+                { "alt": "Photo 3", "src": "/1.jpg" }
+            ]
+        },
+        "Team": {
+            "title": "Notre Équipe",
+            "description": "Plus de 40 employés à votre disposition.",
+            "members": [
+                { "name": "Mahmoudi E.Djamel", "role": "Gérant", "img": "D" },
+                { "name": "Faredj-aitkaci", "role": "Responsable Technique", "img": "F" },
+                { "name": ".", "role": "Partenaire", "img": "Y" },
+                { "name": "Ramzi", "role": "Service commerciale", "img": "R" }
+            ]
+        }
+    },
+    "ProductsPage": {
+        "title": "Nos Produits",
+        "description": "Le meilleur pour votre activité.",
+        "requestDatasheet": "Demander la fiche technique",
+        "items": [
+            {
+                "id": "Extincteurs",
+                "title": "Extincteurs portatifs",
+                "description": "CO2 ,Eau ,Poudre.",
+                "image": "/extincteur-poudre-2kg.png"
+            },
+            {
+                "id": "fire-detectors",
+                "title": "Détecteurs de fumée et de chaleur",
+                "description": "Dispositifs de détection précoce fiables, certifiés pour l'industriel et le tertiaire.",
+                "image": "/1.jpg"
+            },
+            {
+                "id": "control-panels",
+                "title": "Centrales de détection incendie",
+                "description": "Unités centralisées de supervision et de commande pour toute installation.",
+                "image": "/1.jpg"
+            },
+            {
+                "id": "extinguishers",
+                "title": "Extincteurs portatifs",
+                "description": "Une gamme complète d'extincteurs portables pour tout type de feu.",
+                "image": "/1.jpg"
+            }
+        ]
+    },
+    "ServicesPage": {
+        "title": "Nos Solutions",
+        "description": "Le meilleur pour protéger votre industrie.",
+        "learnMore": "En savoir plus",
+        "items": [
+            {
+                "title": "Installation et Maintenance De Reseaux Anti-incendie",
+                "description": "Installation et Maintenance de Reseaux Incendie , Reseaux Sprinkler , ...",
+                "image": "/reseau.jpg",
+                "articleSlug": "Installation-et-Maintenance-Reseaux-Anti-incendie"
+            },
+            {
+                "title": "Extinction Automatique par Aérosol Condensé FirePro",
+                "description": "Technologie d'extinction par aérosol condensé, idéale pour tout les classe de feux .",
+                "image": "/fireproservice.png",
+                "articleSlug": "firepro"
+            },
+            {
+                "title": "Fourtniture et Installation et Maintenance de Systèmes de Détection Incendie et d'Alarme",
+                "description": "System de Detection adressable ou conventionelle , pour tout fonction administrative , Erp , Industriel.",
+                "image": "/detection.png",
+                "articleSlug": "fire-safety-basics"
+            },
+            {
+                "title": "Etude et Conception De Tout System De Protection Incendie.",
+                "description": "Etude et Conception De Tout System De Protection Incendie, Reseau incendie , Detection incendie , extinction automatique , Securité et Evacuations , Conseils et evaluations de risques.",
+                "image": "/Etude.webp",
+                "articleSlug": "etude"
+            },
+            {
+                "title": "Fourniture et Installation d'Equipements de lute anti-incendie.",
+                "description": "Ria , Skid incendie , Extincteurs portatifs , Poteaux incendie , Vanne et piece de rechange....",
+                "image": "/ria-pok.jpg",
+                "articleSlug": "Equipements-de-lutte-anti-incendie"
+            },
+            {
+                "title": "Controle Technique des appareils a pression de gaz et de vapeur.",
+                "description": "NOVEC 1230 , CO2 , FM200, Ig55, chaudiere , GPL , Extincteurs portatifs ....",
+                "image": "/gaz.jpg",
+                "articleSlug": "controle-technique"
+            }
+        ]
+    },
+    "PortfolioPage": {
+        "title": "Notre Portfolio",
+        "description": "Plus que 700 client satisfait.",
+        "viewProject": "Voir le projet"
+    },
+    "ProjectDetails": {
+        "title": "Détails du Projet",
+        "about": "À propos du projet",
+        "challenge": "Le Défi",
+        "solution": "La Solution",
+        "client": "Client",
+        "timeline": "Calendrier",
+        "role": "Rôle"
+    },
+    "BlogPage": {
+        "title": "Notre Blog",
+        "description": "Actualités, idées et histoires de notre équipe.",
+        "readMore": "Lire la suite",
+        "empty": "Aucun article pour le moment. Revenez bientôt !",
+        "relatedArticles": "Articles liés"
+    },
+    "ContactPage": {
+        "title": "Nous contacter",
+        "description": "Une question ou un projet ? Remplissez le formulaire ci-dessous et notre équipe vous répondra rapidement.",
+        "form": {
+            "name": "Nom complet",
+            "namePlaceholder": "Votre nom",
+            "email": "Email",
+            "emailPlaceholder": "vous@exemple.com",
+            "phone": "Téléphone",
+            "phonePlaceholder": "+213 ...",
+            "subject": "Objet",
+            "subjectPlaceholder": "Comment pouvons-nous vous aider ?",
+            "message": "Message",
+            "messagePlaceholder": "Parlez-nous de votre projet...",
+            "submit": "Envoyer le message",
+            "successTitle": "Merci !",
+            "success": "Votre message a bien été reçu. Nous vous répondrons sous peu."
+        },
+        "info": {
+            "addressTitle": "Adresse",
+            "address": "Alger, Algérie",
+            "phoneTitle": "Téléphone",
+            "phone": " +213550093990/+213560093460",
+            "emailTitle": "Email",
+            "email": "contact@simaf.dz",
+            "hoursTitle": "Horaires d'ouverture",
+            "hours": "Dim - Jeu, 9:00 - 17:00"
+        }
+    }
+}

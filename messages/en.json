@@ -1,0 +1,265 @@
+{
+    "Metadata": {
+        "Root": {
+            "title": "SIMAF — Fire protection solutions in Algeria",
+            "titleTemplate": "%s | SIMAF",
+            "description": "SIMAF is the exclusive official FirePro partner in Algeria, delivering reliable fire detection and suppression solutions for industry, data centers, hospitals and infrastructure.",
+            "keywords": "fire protection, fire suppression, FirePro, aerosol, fire detection, fire safety, Algeria, SIMAF"
+        },
+        "Home": {
+            "title": "Fire protection solutions in Algeria",
+            "description": "Exclusive FirePro partner in Algeria. We engineer reliable fire detection and suppression systems for industry, data centers, hospitals and critical infrastructure."
+        },
+        "Products": {
+            "title": "Fire protection products",
+            "description": "Discover our range of FirePro aerosol generators, smoke and heat detectors, fire control panels and portable extinguishers."
+        },
+        "Services": {
+            "title": "Our solutions",
+            "description": "End-to-end fire protection services tailored to industrial sites, data centers, hospitals, hotels, transport and energy infrastructure."
+        },
+        "Portfolio": {
+            "title": "Portfolio",
+            "description": "Browse selected fire protection projects delivered by SIMAF across Algeria and beyond."
+        },
+        "Blog": {
+            "title": "Blog",
+            "description": "News, insights and stories from the SIMAF team on fire safety, suppression technology and industry standards."
+        },
+        "Contact": {
+            "title": "Contact us",
+            "description": "Get in touch with SIMAF. Our team replies within 24 hours to discuss your fire protection project."
+        }
+    },
+    "Navbar": {
+        "home": "Home",
+        "products": "Products",
+        "services": "Services",
+        "portfolio": "Portfolio",
+        "blog": "Blog",
+        "contact": "Contact us",
+        "company": "SIMAF"
+    },
+    "Footer": {
+        "rights": "All rights reserved",
+        "socials": [
+            {
+                "label": "Facebook",
+                "url": "https://facebook.com",
+                "icon": "facebook"
+            },
+            {
+                "label": "Instagram",
+                "url": "https://instagram.com",
+                "icon": "instagram"
+            }
+        ]
+    },
+    "HomePage": {
+        "Hero": {
+            "cta": "Contact us",
+            "slides": [
+                {
+                    "title": "SIMAF — Exclusive official FirePro partner in Algeria.",
+                    "image": "/1.jpg"
+                },
+                {
+                    "title": "Reliable fire suppression for any environment.",
+                    "image": "/1.jpg"
+                },
+                {
+                    "title": "Engineering safety, protecting what matters.",
+                    "image": "/1.jpg"
+                }
+            ]
+        },
+        "LogosWheel": {
+            "logos": [
+                { "alt": "Partner 1", "src": "/1.jpg" },
+                { "alt": "Partner 2", "src": "/1.jpg" },
+                { "alt": "Partner 3", "src": "/1.jpg" },
+                { "alt": "Partner 4", "src": "/1.jpg" },
+                { "alt": "Partner 5", "src": "/1.jpg" },
+                { "alt": "Partner 6", "src": "/1.jpg" }
+            ]
+        },
+        "Quote": {
+            "text": "The best, to avoid the worst.",
+            "author": "Ahmed Mahmoudi"
+        },
+        "Projects": {
+            "title": "Our Projects",
+            "description": "Explore some of the projects we have delivered over the years.",
+            "viewAll": "View All Projects",
+            "items": [
+                {
+                    "id": "1",
+                    "title": "Project Alpha",
+                    "desc": "Industrial site protection",
+                    "image": "/1.jpg"
+                },
+                {
+                    "id": "2",
+                    "title": "Project Beta",
+                    "desc": "Data center suppression system",
+                    "image": "/1.jpg"
+                },
+                {
+                    "id": "3",
+                    "title": "Project Gamma",
+                    "desc": "Hospital fire safety overhaul",
+                    "image": "/1.jpg"
+                }
+            ]
+        },
+        "FeaturedServices": {
+            "title": "Our Services",
+            "description": "We offer top-notch services tailored to your needs.",
+            "viewAll": "Explore Services"
+        },
+        "Enroll": {
+            "title": "Ready to work with us?",
+            "description": "Get in touch with our team — we'll get back to you within 24 hours.",
+            "btn": "Contact us",
+            "photos": [
+                { "alt": "Photo 1", "src": "/1.jpg" },
+                { "alt": "Photo 2", "src": "/1.jpg" },
+                { "alt": "Photo 3", "src": "/1.jpg" }
+            ]
+        },
+        "Team": {
+            "title": "Our Team",
+            "description": "Meet the passionate people behind our success.",
+            "members": [
+                { "name": "Alice", "role": "CEO", "img": "A" },
+                { "name": "Bob", "role": "CTO", "img": "B" },
+                { "name": "Charlie", "role": "Lead Designer", "img": "C" },
+                { "name": "Diana", "role": "Marketing Head", "img": "D" }
+            ]
+        }
+    },
+    "ProductsPage": {
+        "title": "Our Products",
+        "description": "Discover our range of fire protection products built to keep your business safe.",
+        "requestDatasheet": "Request datasheet",
+        "items": [
+            {
+                "id": "fp-aerosol",
+                "title": "FirePro Aerosol Generators",
+                "description": "Condensed aerosol fire extinguishing technology, ideal for enclosed spaces.",
+                "image": "/1.jpg"
+            },
+            {
+                "id": "fire-detectors",
+                "title": "Smoke & Heat Detectors",
+                "description": "Reliable early-detection devices certified for commercial and industrial use.",
+                "image": "/1.jpg"
+            },
+            {
+                "id": "control-panels",
+                "title": "Fire Control Panels",
+                "description": "Centralized monitoring and control units for any fire protection installation.",
+                "image": "/1.jpg"
+            },
+            {
+                "id": "extinguishers",
+                "title": "Portable Extinguishers",
+                "description": "A complete range of portable fire extinguishers for every type of fire.",
+                "image": "/1.jpg"
+            }
+        ]
+    },
+    "ServicesPage": {
+        "title": "Our Solutions",
+        "description": "Comprehensive fire protection solutions tailored to your sector.",
+        "learnMore": "Learn more",
+        "items": [
+            {
+                "title": "Etude Et Installations , Maintenance De Reseaux D'incendie",
+                "description": "Nous Vous Offrons Des Services Complets D'etude Et D'installation De Reseaux D'incendie, Assurant La Protection Optimale De Vos Installations.",
+                "image": "/1.jpg",
+                "articleSlug": "fire-safety-basics"
+            },
+            {
+                "title": "Data Centers",
+                "description": "Aerosol suppression that protects equipment without water damage.",
+                "image": "/1.jpg",
+                "articleSlug": "hello-world"
+            },
+            {
+                "title": "Hospitals",
+                "description": "Sensitive-environment-ready solutions complying with health regulations.",
+                "image": "/1.jpg",
+                "articleSlug": "fire-safety-basics"
+            },
+            {
+                "title": "Hotels & Offices",
+                "description": "Discreet, reliable installations preserving comfort and aesthetics.",
+                "image": "/1.jpg",
+                "articleSlug": "hello-world"
+            },
+            {
+                "title": "Marine & Transport",
+                "description": "Suppression systems designed for vehicles, trains and vessels.",
+                "image": "/1.jpg",
+                "articleSlug": "fire-safety-basics"
+            },
+            {
+                "title": "Energy & Utilities",
+                "description": "Protecting critical electrical and energy infrastructure.",
+                "image": "/1.jpg",
+                "articleSlug": "hello-world"
+            }
+        ]
+    },
+    "PortfolioPage": {
+        "title": "Our Portfolio",
+        "description": "Take a look at some of the work we've done for our clients.",
+        "viewProject": "View Project"
+    },
+    "ProjectDetails": {
+        "title": "Project Details",
+        "about": "About The Project",
+        "challenge": "The Challenge",
+        "solution": "The Solution",
+        "client": "Client",
+        "timeline": "Timeline",
+        "role": "Role"
+    },
+    "BlogPage": {
+        "title": "Our Blog",
+        "description": "News, insights and stories from our team.",
+        "readMore": "Read More",
+        "empty": "No articles yet. Check back soon!",
+        "relatedArticles": "Related Articles"
+    },
+    "ContactPage": {
+        "title": "Contact us",
+        "description": "Have a question or a project? Fill out the form below and our team will get back to you shortly.",
+        "form": {
+            "name": "Full name",
+            "namePlaceholder": "Your name",
+            "email": "Email",
+            "emailPlaceholder": "you@example.com",
+            "phone": "Phone",
+            "phonePlaceholder": "+213 ...",
+            "subject": "Subject",
+            "subjectPlaceholder": "What can we help you with?",
+            "message": "Message",
+            "messagePlaceholder": "Tell us about your project...",
+            "submit": "Send message",
+            "successTitle": "Thanks!",
+            "success": "Your message was received. We'll get back to you soon."
+        },
+        "info": {
+            "addressTitle": "Address",
+            "address": "Algiers, Algeria",
+            "phoneTitle": "Phone",
+            "phone": "+213 555 000 000",
+            "emailTitle": "Email",
+            "email": "contact@simaf.dz",
+            "hoursTitle": "Opening hours",
+            "hours": "Sun - Thu, 9:00 - 17:00"
+        }
+    }
+}

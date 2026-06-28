@@ -1,0 +1,49 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+@plugin "daisyui" {
+    themes: simaf --default;
+}
+
+@plugin "daisyui/theme" {
+    name: "simaf";
+    default: true;
+    prefersdark: false;
+    color-scheme: light;
+
+    --color-base-100: oklch(100% 0 0);
+    --color-base-200: oklch(97.5% 0 0);
+    --color-base-300: oklch(94% 0 0);
+    --color-base-content: oklch(20% 0.02 250);
+
+    --color-primary: oklch(57% 0.21 27);
+    --color-primary-content: oklch(100% 0 0);
+
+    --color-secondary: oklch(22% 0.05 250);
+    --color-secondary-content: oklch(100% 0 0);
+
+    --color-accent: oklch(86% 0.18 95);
+    --color-accent-content: oklch(20% 0.02 250);
+
+    --color-neutral: oklch(22% 0.05 250);
+    --color-neutral-content: oklch(98% 0 0);
+
+    --color-info: oklch(70% 0.14 230);
+    --color-info-content: oklch(100% 0 0);
+    --color-success: oklch(64% 0.16 145);
+    --color-success-content: oklch(100% 0 0);
+    --color-warning: oklch(86% 0.18 95);
+    --color-warning-content: oklch(20% 0.02 250);
+    --color-error: oklch(57% 0.21 27);
+    --color-error-content: oklch(100% 0 0);
+
+    --radius-selector: 0.25rem;
+    --radius-field: 0.25rem;
+    --radius-box: 0.5rem;
+
+    --size-selector: 0.25rem;
+    --size-field: 0.25rem;
+
+    --border: 1px;
+    --depth: 0;
+    --noise: 0;
+}
