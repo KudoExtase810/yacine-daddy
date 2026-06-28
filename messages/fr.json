@@ -31,6 +31,10 @@
             "description": "Contactez SIMAF. Notre équipe vous répond sous 24 heures pour échanger sur votre projet de protection incendie."
         }
     },
+    "TopBar": {
+        "phones": ["+213 550 09 39 90", "+213 560 09 34 60"],
+        "email": "contact@simaf.dz"
+    },
     "Navbar": {
         "home": "Accueil",
         "products": "Produits",
@@ -74,6 +78,7 @@
             ]
         },
         "LogosWheel": {
+            "title": "Ils nous font confiance",
             "logos": [
                 { "alt": "Partenaire 1", "src": "/Cert/1.webp" },
                 { "alt": "Partenaire 2", "src": "/Cert/2.png" },
@@ -86,6 +91,20 @@
                 { "alt": "Partenaire 9", "src": "/Cert/9.webp" },
                 { "alt": "Partenaire 10", "src": "/Cert/10.webp" },
                 { "alt": "Partenaire 11", "src": "/Cert/11.png" }
+            ]
+        },
+        "About": {
+            "title": "À propos de SIMAF",
+            "paragraphs": [
+                "Depuis plus de vingt ans, SIMAF accompagne les industriels, les infrastructures critiques et les établissements recevant du public dans la protection de leurs personnes et de leurs biens contre l'incendie.",
+                "Partenaire officiel exclusif de FirePro en Algérie, nous concevons, installons et maintenons des systèmes complets de détection, d'extinction et de sécurité incendie adaptés à chaque environnement."
+            ],
+            "cta": "En savoir plus",
+            "photos": [
+                { "alt": "Réalisation 1", "src": "/FIREPRO.jpg" },
+                { "alt": "Réalisation 2", "src": "/reseau.jpg" },
+                { "alt": "Réalisation 3", "src": "/detection.png" },
+                { "alt": "Réalisation 4", "src": "/Etude.webp" }
             ]
         },
         "Quote": {
@@ -131,6 +150,20 @@
                 { "alt": "Photo 2", "src": "/Perso.png" },
                 { "alt": "Photo 3", "src": "/1.jpg" }
             ]
+        },
+        "Banner": {
+            "image": "/FIREPRO.jpg",
+            "alt": "SIMAF"
+        },
+        "Map": {
+            "embedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d51200.1!2d3.0586!3d36.7538!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x128fb27d3a55555b%3A0x12345!2sAlger!5e0!3m2!1sfr!2sdz!4v1700000000000",
+            "title": "Notre emplacement"
+        },
+        "Newsletter": {
+            "title": "Restez informé",
+            "description": "Abonnez-vous à notre newsletter pour recevoir nos actualités et nos conseils en protection incendie.",
+            "placeholder": "Votre adresse email",
+            "button": "S'abonner"
         },
         "Team": {
             "title": "Notre Équipe",

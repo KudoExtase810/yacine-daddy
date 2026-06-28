@@ -5,14 +5,7 @@ import { useParams } from "next/navigation";
 import { type Locale, useLocale } from "next-intl";
 import { useTransition } from "react";
 
-import {
-    Select,
-    SelectContent,
-    SelectItem,
-    SelectTrigger,
-    SelectValue,
-} from "@/components/ui/select";
-import { LOCALES } from "@/constants";
+import { LOCALES } from "@/lib/constants";
 
 const LocaleSwitcher = () => {
     const currLocale = useLocale();
@@ -33,23 +26,44 @@ const LocaleSwitcher = () => {
 
     const getLocaleName = (locale: Locale) => {
         if (locale === "fr") return "Français";
-        if (locale === "en") return "العربية";
+        if (locale === "en") return "English";
         return locale;
     };
 
     return (
-        <Select
-            onValueChange={switchLocale}
-            defaultValue={currLocale}
-            disabled={isPending}
-        >
-            <SelectTrigger className="w-auto h-8 gap-2 px-2 focus:ring-0 focus:ring-offset-0 border-none bg-transparent shadow-none hover:bg-accent/50">
-                <SelectValue placeholder="Language" />
-            </SelectTrigger>
-            <SelectContent>
+        <div className="dropdown dropdown-end">
+            <div
+                tabIndex={0}
+                role="button"
+                aria-label="Language"
+                className={`btn btn-ghost btn-sm gap-2 ${
+                    isPending ? "btn-disabled" : ""
+                }`}
+            >
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                    suppressHydrationWarning
+                    className="w-5 h-3.5 object-cover rounded-[2px]"
+                    src={`/flags/${currLocale}.svg`}
+                    alt={currLocale}
+                />
+                <span className="hidden sm:inline text-sm font-medium uppercase">
+                    {currLocale}
+                </span>
+            </div>
+            <ul
+                tabIndex={0}
+                className="dropdown-content menu menu-sm bg-base-100 text-base-content rounded-box z-50 mt-2 w-40 p-2 shadow"
+            >
                 {LOCALES.map((locale) => (
-                    <SelectItem key={locale} value={locale}>
-                        <div className="flex items-center gap-2">
+                    <li key={locale}>
+                        <button
+                            type="button"
+                            onClick={() => switchLocale(locale)}
+                            className={
+                                locale === currLocale ? "active" : ""
+                            }
+                        >
                             {/* eslint-disable-next-line @next/next/no-img-element */}
                             <img
                                 suppressHydrationWarning
@@ -57,14 +71,14 @@ const LocaleSwitcher = () => {
                                 src={`/flags/${locale}.svg`}
                                 alt={locale}
                             />
-                            <span className="text-sm font-medium">
+                            <span className="text-sm">
                                 {getLocaleName(locale)}
                             </span>
-                        </div>
-                    </SelectItem>
+                        </button>
+                    </li>
                 ))}
-            </SelectContent>
-        </Select>
+            </ul>
+        </div>
     );
 };
 

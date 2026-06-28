@@ -17,7 +17,7 @@ export const Hero = () => {
     const t = useTranslations("HomePage.Hero");
     const slides = t.raw("slides") as Slide[];
     const autoPlayPlugin = useRef(
-        Autoplay({ delay: 4000, stopOnInteraction: true }),
+        Autoplay({ delay: 5000, stopOnInteraction: false }),
     );
     const fadePlugin = useRef(Fade({}));
 

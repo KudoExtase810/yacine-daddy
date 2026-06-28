@@ -6,6 +6,7 @@ import { notFound } from "next/navigation";
 import "../globals.css";
 import { routing } from "@/i18n/routing";
 import { Navbar } from "@/components/layout/Navbar";
+import { TopBar } from "@/components/layout/TopBar";
 import { Footer } from "@/components/layout/Footer";
 import {
     ORGANIZATION,
@@ -63,6 +64,7 @@ export default async function RootLayout({
         <html lang={locale}>
             <body className={`${poppins.className} antialiased`}>
                 <NextIntlClientProvider>
+                    <TopBar />
                     <Navbar />
                     <main className="min-h-screen">{children}</main>
                     <Footer />

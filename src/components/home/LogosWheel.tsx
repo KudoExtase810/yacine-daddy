@@ -10,6 +10,9 @@ export const LogosWheel = () => {
     return (
         <section className="py-12 bg-base-100 overflow-hidden">
             <div className="container mx-auto px-4">
+                <h2 className="text-center text-lg md:text-2xl font-semibold opacity-70 mb-8">
+                    {t("title")}
+                </h2>
                 <div className="relative w-full overflow-hidden [mask-image:linear-gradient(to_right,transparent,black_10%,black_90%,transparent)]">
                     <div className="flex w-max gap-12 animate-[scroll_30s_linear_infinite]">
                         {loop.map((logo, i) => (

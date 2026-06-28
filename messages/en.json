@@ -31,6 +31,10 @@
             "description": "Get in touch with SIMAF. Our team replies within 24 hours to discuss your fire protection project."
         }
     },
+    "TopBar": {
+        "phones": ["+213 550 09 39 90", "+213 560 09 34 60"],
+        "email": "contact@simaf.dz"
+    },
     "Navbar": {
         "home": "Home",
         "products": "Products",
@@ -74,6 +78,7 @@
             ]
         },
         "LogosWheel": {
+            "title": "Trusted by leading organizations",
             "logos": [
                 { "alt": "Partner 1", "src": "/1.jpg" },
                 { "alt": "Partner 2", "src": "/1.jpg" },
@@ -81,6 +86,20 @@
                 { "alt": "Partner 4", "src": "/1.jpg" },
                 { "alt": "Partner 5", "src": "/1.jpg" },
                 { "alt": "Partner 6", "src": "/1.jpg" }
+            ]
+        },
+        "About": {
+            "title": "About SIMAF",
+            "paragraphs": [
+                "For over twenty years, SIMAF has supported industrial operators, critical infrastructure and public buildings in protecting people and assets from fire.",
+                "As the exclusive official FirePro partner in Algeria, we design, install and maintain complete fire detection, suppression and safety systems tailored to every environment."
+            ],
+            "cta": "Learn more",
+            "photos": [
+                { "alt": "Project 1", "src": "/FIREPRO.jpg" },
+                { "alt": "Project 2", "src": "/reseau.jpg" },
+                { "alt": "Project 3", "src": "/detection.png" },
+                { "alt": "Project 4", "src": "/Etude.webp" }
             ]
         },
         "Quote": {
@@ -126,6 +145,20 @@
                 { "alt": "Photo 2", "src": "/1.jpg" },
                 { "alt": "Photo 3", "src": "/1.jpg" }
             ]
+        },
+        "Banner": {
+            "image": "/FIREPRO.jpg",
+            "alt": "SIMAF"
+        },
+        "Map": {
+            "embedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d51200.1!2d3.0586!3d36.7538!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x128fb27d3a55555b%3A0x12345!2sAlger!5e0!3m2!1sen!2sdz!4v1700000000000",
+            "title": "Our location"
+        },
+        "Newsletter": {
+            "title": "Stay informed",
+            "description": "Subscribe to our newsletter for the latest news and fire protection insights.",
+            "placeholder": "Your email address",
+            "button": "Subscribe"
         },
         "Team": {
             "title": "Our Team",
